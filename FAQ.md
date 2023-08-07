@@ -24,18 +24,6 @@
 
 **A:** Genes that share significant eQTLs are grouped together, where 'significant' depends on the P-value you give the `--geneGroupPvalueThreshold` flag. Smaller P-values generally lead to smaller gene groups; larger P-values generally lead to large gene groups. When P=1, all genes sharing at least one observed SNP-gene estimate in the data will be grouped. When P=0, you are effectively performing univariable MR for each available gene. We use the default P-value threshold of 5e-8 to keep gene groups from growing to be exceedingly large.
 
-**Q:** 
-
-**A:** 
-
-**Q:** 
-
-**A:** 
-
-**Q:** 
-
-**A:** 
-
 
 
 
