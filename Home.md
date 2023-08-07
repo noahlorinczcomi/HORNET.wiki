@@ -1,1 +1,1 @@
-Welcome to the HORNET wiki!
+Please check out our FAQ section (right) for any issues you are having. If these do not answer your questions, please email noahlorinczcomi at gmail dot com and we would be happy to help you.
