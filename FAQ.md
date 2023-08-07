@@ -16,7 +16,7 @@
 **A:** GTEx data do not contain a column representing rsIDs, but HORNET needs rsIDs. If you tell HORNET that you are using GTEx data, it will automatically attach rsIDs. You also do not need to specify the eQTL Z-statistic, gene BP, SNP BP, or effect allele column names because HORNET already knows what their column names should be. *NOTE: If you have downloaded the GTEx data from https://gtexportal.org/home/datasets then in any way modified its contents or column names, you should set the `--isRawGTEx` flag to be 'no' or 'false'. Then you will need to specify the eQTL Z-statistic, gene BP, SNP BP, and effect allele column names.
 
 # Setting MVMR Parameters
-**Q: Why should I only perform MVMR in loci that are associated with my outcome phenotype?**
+**Q: Why should I only perform MVMR in loci that are associated with the outcome phenotype?**
 
 **A:** The basic MR model for a locus is $\boldsymbol\alpha=\mathbf B\boldsymbol\theta$. If a locus has no significant associations with the outcome phenotype (however you would like to define 'significant'), then there is evidence that $\boldsymbol\alpha=\boldsymbol 0$, which implies $\boldsymbol\theta=\boldsymbol 0$ and so we don't necessarily need to perform MR in these loci. Really the restriction to outcome loci is for computational and time efficiency, and the assumption of $\boldsymbol\alpha=\boldsymbol 0$ when we do not observe anything statistically 'significant' may not always be true.
 
