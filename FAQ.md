@@ -27,6 +27,6 @@
 # Saving and Interpreting Results
 **Q: Why didn't HORNET save any images of estimated gene regulatory networks?**
 
-**A:** In order to create and save these images, The `--graphNetworks` flag must receive 'yes' or 'true', the `--networkR2Thres` must be set to an achievable level, and `--minMVMRIVs` must be at least 50. That is, only loci with genetic variance explained in the disease phenotype greater than what you set `--networkR2Thres` to will be considered candidates for MNet to estimate a regulatory network, and these loci must have used at least 50 IVs. The constraint of 50 IVs is to achieve stable(r) covariance estimation. Anecdotally, experience suggests that the most common reason for HORNET not to plot network graphs is that `--networkR2Thres` and is too large and `--minMVMRIVs` is too small.
+**A:** In order to create and save these images, the `--graphNetworks` flag must receive 'yes' or 'true', the `--networkR2Thres` must be set to an achievable level, and `--minMVMRIVs` must be at least 50. That is, only loci with genetic variance explained in the disease phenotype greater than what you set `--networkR2Thres` to will be considered candidates for MNet to estimate a regulatory network, and these loci must have used at least 50 IVs. The constraint of 50 IVs is to achieve stable(r) covariance estimation. Anecdotally, experience suggests that the most common reason for HORNET not to plot network graphs is that `--networkR2Thres` and is too large and `--minMVMRIVs` is too small.
 
 
