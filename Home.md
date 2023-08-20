@@ -1,1 +1,1 @@
-Please check out our FAQ section (right) for any issues you are having. If these do not answer your questions, please email noahlorinczcomi at gmail dot com and we would be happy to help you.
+Please check out our [FAQ](https://github.com/noahlorinczcomi/HORNET/wiki/FAQ) for any issues you are having. If these do not answer your questions, please email noahlorinczcomi@gmail.com and we would be happy to help you.
