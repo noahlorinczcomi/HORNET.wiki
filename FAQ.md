@@ -1,4 +1,4 @@
-# Data Structure
+# Input Data Structure
 **Q: What if my GWAS data does not contain a column that specifies the rsID of each SNP?**
 
 **A:** We are currently developing a tool to help you. In the mean time, you can use 1000 Genomes `.bim` files to map markernames (e.g., SNP IDs of the format 'CHR:BP:A1:A2' or any other similar format) to rsIDs. We provide `.bim` files, which can be loaded into R using the `data.table::fread()` function, for 1000 Genomes Phase 3 in the `hornet/data/maps/fullMaps/1kgPhase3MapAllSNPs.txt` file.
@@ -24,6 +24,8 @@
 
 **A:** Genes that share significant eQTLs are grouped together, where 'significant' depends on the P-value you give the `--geneGroupPvalueThreshold` flag. Smaller P-values generally lead to smaller gene groups; larger P-values generally lead to large gene groups. When P=1, all genes sharing at least one observed SNP-gene estimate in the data will be grouped. When P=0, you are effectively performing univariable MR for each available gene. We use the default P-value threshold of 5e-8 to keep gene groups from growing to be exceedingly large.
 
-
+# Saving and Interpreting Results
+**Q: Why didn't HORNET save any images of estimated gene regulatory networks?**
+**A:** In order to create and save these images, The `--graphNetworks` flag must receive 'yes' or 'true', the `--networkR2Thres` must be set to an achievable level, and `--minMVMRIVs` must be at least 50. That is, only loci with genetic variance explained in the disease phenotype greater than what you set `--networkR2Thres` to will be considered candidates for MNet to estimate a regulatory network, and these loci must have used at least 50 IVs. The constraint of 50 IVs is to achieve stable(r) covariance estimation. Anecdotally, experience suggests that the most common reason for HORNET not to plot network graphs is that `--networkR2Thres` and is too large and `--minMVMRIVs` is too small.
 
 
