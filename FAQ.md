@@ -15,6 +15,13 @@
 
 **A:** GTEx data do not contain a column representing rsIDs, but HORNET needs rsIDs. If you tell HORNET that you are using GTEx data, it will automatically attach rsIDs. You also do not need to specify the eQTL Z-statistic, gene BP, SNP BP, or effect allele column names because HORNET already knows what their column names should be. *NOTE: If you have downloaded the GTEx data from https://gtexportal.org/home/datasets then in any way modified its contents or column names, you should set the `--isRawGTEx` flag to be 'no' or 'false'. Then you will need to specify the eQTL Z-statistic, gene BP, SNP BP, and effect allele column names.
 
+# Software compatibility
+**Q: After running `unixconfig`, I see: `./unixconfig: line 5: pip: command not found`; or, when trying trying to run `hornet.py` I see `module <___> not found` ... why?**
+**A:** This indicates that the Python modules that HORNET requires were not installed because `pip`, Pythons package manager, was not found. You can solve this problem by running `sudo apt install python3-pip` or by using an Anaconda terminal. After you do this, you'll still need to run `pip install -r requirements.txt` from within the HORNET directory.
+
+**Q: PLINK is giving me an error about some sort of 32-/64-bit problem**
+**A:** 32-bit PLINK v1.9 is automatically included with the HORNET software, but you may require the 64-bit version. If you're on windows, the contents of the `HORNET/plinkdir/windows` folder need to be deleted and replaced with [this](https://s3.amazonaws.com/plink1-assets/plink_win64_20230116.zip) then unzip; if you're on linux, replace the contents of `HORNET/plinkdir/linux` with [this](https://s3.amazonaws.com/plink1-assets/plink_linux_x86_64_20230116.zip) and unzip; if you're on Mac, you automatically have the 64-bit version and there is no 32-bit version.
+
 # Setting MVMR Parameters
 **Q: Why should I only perform MVMR in loci that are associated with the outcome phenotype?**
 
